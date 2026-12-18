@@ -1,8 +1,15 @@
-# Hi, I'm Mohamed Rashed 👋
+<div align="center">
 
-**Frontend Developer** building fast, responsive, bilingual (Arabic / English) websites.
+# Mohamed Rashed
 
-📍 Egypt · 📧 [mohamed.rashed.dev@gmail.com](mailto:mohamed.rashed.dev@gmail.com)
+### Frontend Developer · Next.js · React · TypeScript
+
+Building fast, responsive, bilingual (Arabic / English) websites.
+
+<a href="mailto:mohamed.rashed.dev@gmail.com"><img src="https://img.shields.io/badge/Email-mohamed.rashed.dev%40gmail.com-58A6FF?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<img src="https://img.shields.io/badge/Location-Egypt-58A6FF?style=flat-square&logo=googlemaps&logoColor=white" alt="Egypt">
+
+</div>
 
 ## Tech
 
