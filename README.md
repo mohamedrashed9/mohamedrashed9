@@ -13,7 +13,7 @@
 ### [Bisku Market — Grocery website](https://github.com/mohamedrashed9/bisku-market-showcase)
 Bilingual RTL/LTR grocery website showcase (Next.js, Arabic / English). Source code is proprietary.
 
-<a href="https://github.com/mohamedrashed9/bisku-market-showcase"><img src="https://raw.githubusercontent.com/mohamedrashed9/bisku-market-showcase/main/screenshots/en-desktop-hero.png" width="600" alt="Bisku Market landing page"></a>
+<a href="https://github.com/mohamedrashed9/bisku-market-showcase"><img src="https://raw.githubusercontent.com/mohamedrashed9/bisku-market-showcase/main/screenshots/home-desktop.jpg" width="600" alt="Bisku Market landing page"></a>
 
 ### [Mizan — Gold-shop app landing page](https://github.com/mohamedrashed9/Mizan-website-showcase)
 Bilingual RTL/LTR landing page for an accounting app used by gold shops in Egypt.
