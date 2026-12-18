@@ -1,14 +1,8 @@
-<div align="center">
+# Hi, I'm Mohamed Rashed 👋
 
-# Mohamed Rashed
+**Frontend Developer** building fast, responsive, bilingual (Arabic / English) websites.
 
-### Frontend Developer · Next.js · React · TypeScript
-
-Building fast, responsive, bilingual (Arabic / English) websites.
-
-Egypt · [mohamed.rashed.dev@gmail.com](mailto:mohamed.rashed.dev@gmail.com)
-
-</div>
+📍 Egypt · 📧 [mohamed.rashed.dev@gmail.com](mailto:mohamed.rashed.dev@gmail.com)
 
 ## Tech
 
