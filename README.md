@@ -1,13 +1,8 @@
-<div align="center">
-
-<a href="https://github.com/mohamedrashed9"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=30&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=60&lines=Hi%2C+I'm+Mohamed+Rashed;Frontend+Developer;Next.js+%C2%B7+React+%C2%B7+TypeScript;Bilingual+Arabic+%2F+English+websites" alt="Hi, I'm Mohamed Rashed, Frontend Developer"></a>
+# Hi, I'm Mohamed Rashed 👋
 
 **Frontend Developer** building fast, responsive, bilingual (Arabic / English) websites.
 
-<a href="mailto:mohamed.rashed.dev@gmail.com"><img src="https://img.shields.io/badge/Email-mohamed.rashed.dev%40gmail.com-58A6FF?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-<img src="https://img.shields.io/badge/Location-Egypt-58A6FF?style=flat-square&logo=googlemaps&logoColor=white" alt="Egypt">
-
-</div>
+📍 Egypt · 📧 [mohamed.rashed.dev@gmail.com](mailto:mohamed.rashed.dev@gmail.com)
 
 ## Tech
 
