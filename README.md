@@ -1,19 +1,26 @@
 # Hi, I'm Mohamed Rashed 👋
 
-**Frontend Developer** building fast, responsive, bilingual (Arabic / English) websites.
+**Frontend Developer** building multilingual, production-ready web apps with Next.js, React and TypeScript, in English, Arabic and Russian, right-to-left included.
 
-📍 Egypt · 📧 [mohamed.rashed.dev@gmail.com](mailto:mohamed.rashed.dev@gmail.com)
+📍 Shebeen El-Kom, Egypt · 📧 [mohamed.rashed.dev@gmail.com](mailto:mohamed.rashed.dev@gmail.com)
+
+🌐 [Portfolio](https://mohamed-rashed-nine.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/mohamed-rashed-dev) · 📄 [CV](https://mohamed-rashed-nine.vercel.app/Mohamed-Rashed-CV.pdf)
 
 ## Tech
 
-[![Tech](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,git,vercel)](https://skillicons.dev)
+[![Tech](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,firebase,git,vercel)](https://skillicons.dev)
 
 ## Featured work
 
 ### [Bisku Market — Grocery website](https://github.com/mohamedrashed9/bisku-market-showcase)
-Bilingual RTL/LTR grocery website showcase (Next.js, Arabic / English). Source code is proprietary.
+Bilingual RTL/LTR grocery storefront built from scratch: cart, checkout, order tracking and push notifications.
+Next.js · React · TypeScript · TanStack Query · Zod · Vitest · Playwright. Source code is proprietary.
 
 <a href="https://github.com/mohamedrashed9/bisku-market-showcase"><img src="https://raw.githubusercontent.com/mohamedrashed9/bisku-market-showcase/main/screenshots/home-desktop.jpg" width="600" alt="Bisku Market landing page"></a>
+
+### [Memories Map — Group memories app](https://github.com/mohamedrashed9/Memories-map)
+Invite-only, Arabic-first PWA for a small group: a map of places, a timeline, a shared photo album and real-time chat. Works offline and ships to Android.
+JavaScript · Firebase · Web Push · Capacitor · Playwright
 
 ### [Mizan — Gold-shop app landing page](https://github.com/mohamedrashed9/Mizan-website-showcase)
 Bilingual RTL/LTR landing page for an accounting app used by gold shops in Egypt.
